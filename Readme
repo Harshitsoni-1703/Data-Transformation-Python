@@ -1,0 +1,9 @@
+# Simple JSON ETL Project
+
+This project demonstrates basic ETL (Extract, Transform, Load) operations using Python. The application reads data from a JSON file, applies transformations such as filtering and data cleaning, and loads the processed data for storage or further analysis. It also includes MySQL database connectivity.
+
+## Technologies Used
+- Python
+- JSON
+- MySQL Connector
+- Pandas (if used)
