@@ -1,0 +1,66 @@
+[
+  {
+    "employee_id": 101,
+    "name": "aarav sharma",
+    "department": "Engineering",
+    "email": "AARAV.sharma@Company.com",
+    "salary": 85000,
+    "joining_date": "2022-03-15"
+  },
+  {
+    "employee_id": 102,
+    "name": "PRIYA PATEL",
+    "department": "Marketing",
+    "email": "priya.patelCOMPANY.COM", 
+    "salary": null,
+    "joining_date": "2023-01-10"
+  },
+  {
+    "employee_id": 103,
+    "name": "aMit vErMa",
+    "department": null,
+    "email": "Amit.Verma@company.", 
+    "salary": 60000,
+    "joining_date": "2021-06-20"
+  },
+  {
+    "employee_id": 104,
+    "name": "AjayYADAv",
+    "department": "HR",
+    "email": null,
+    "salary": 55000,
+    "joining_date": null
+  },
+  {
+    "employee_id": 105,
+    "name": "Rohan Das",
+    "department": "Engineering",
+    "email": " ROHAN.DAS@company.com ",
+    "salary": 92000,
+    "joining_date": "2024-02-01"
+  },
+  {
+    "employee_id": 106,
+    "name": "AnAnYa ReDdY",
+    "department": "Sales",
+    "email": "ananya.reddy@com@pany.com", 
+    "salary": 48000,
+    "joining_date": "2023-11-15"
+  },
+  {
+    "employee_id": 107,
+    "name": "VIKRAM MALHOTRA",
+    "department": "Marketing",
+    "email": "vikram.m.company.com", 
+    "salary": 72000,
+    "joining_date": "2022-08-19"
+  },
+  {
+    "employee_id": 108,
+    "name": "sanya khan",
+    "department": null,
+    "email": "SANYA.KHAN@company.com",
+    "salary": null,
+    "joining_date": "2025-01-05"
+  }
+]

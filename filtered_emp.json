@@ -1,0 +1,82 @@
+[
+    {
+        "employee_id":101,
+        "name":"Aarav Sharma",
+        "department":"Engineering",
+        "email":"aarav.sharma@company.com",
+        "salary":85000,
+        "joining_date":"2022-03-15",
+        "New salary":93500,
+        "incremented Amount":8500
+    },
+    {
+        "employee_id":102,
+        "name":"Priya Patel",
+        "department":"Marketing",
+        "email":"invalid email",
+        "salary":68666,
+        "joining_date":"2023-01-10",
+        "New salary":75532,
+        "incremented Amount":6866
+    },
+    {
+        "employee_id":103,
+        "name":"Amit Verma",
+        "department":"Not Available",
+        "email":"amit.verma@company.",
+        "salary":60000,
+        "joining_date":"2021-06-20",
+        "New salary":66000,
+        "incremented Amount":6000
+    },
+    {
+        "employee_id":104,
+        "name":"Neha Singh",
+        "department":"HR",
+        "email":"invalid email",
+        "salary":55000,
+        "joining_date":"Date Not Available",
+        "New salary":60500,
+        "incremented Amount":5500
+    },
+    {
+        "employee_id":105,
+        "name":"Rohan Das",
+        "department":"Engineering",
+        "email":"rohan.das@company.com",
+        "salary":92000,
+        "joining_date":"2024-02-01",
+        "New salary":101200,
+        "incremented Amount":9200
+    },
+    {
+        "employee_id":106,
+        "name":"Ananya Reddy",
+        "department":"Sales",
+        "email":"ananya.reddy@com@pany.com",
+        "salary":48000,
+        "joining_date":"2023-11-15",
+        "New salary":52800,
+        "incremented Amount":4800
+    },
+    {
+        "employee_id":107,
+        "name":"Vikram Malhotra",
+        "department":"Marketing",
+        "email":"invalid email",
+        "salary":72000,
+        "joining_date":"2022-08-19",
+        "New salary":79200,
+        "incremented Amount":7200
+    },
+    {
+        "employee_id":108,
+        "name":"Sanya Khan",
+        "department":"Not Available",
+        "email":"sanya.khan@company.com",
+        "salary":68666,
+        "joining_date":"2025-01-05",
+        "New salary":75532,
+        "incremented Amount":6866
+    }
+]
